@@ -45,6 +45,11 @@ Fundamentos-de-Probabilidad/
 
 Ana Carolina Cabrera Blandón.
 
+## Herramientas
+
+- **R** — talleres y proyecto sobre probabilidad condicional y distribuciones.
+- **R Markdown** — informes reproducibles renderizados en HTML.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Talleres/`, `Parciales/`, `Recursos/`, `Proyectos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
