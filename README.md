@@ -12,13 +12,13 @@ Escuela Colombiana de Ingeniería Julio Garavito
 ```
 Fundamentos-de-Probabilidad/
 ├── Talleres/
-│   ├── Taller-Probabilidad-Condicional-en-R-FPRO/
-│   ├── Taller-Distribucion-Normal-Salarios-FPRO/
-│   ├── Taller-Distribucion-Discreta-Valor-Esperado-FPRO/
+│   ├── Probabilidad-Condicional-FPRO/
+│   ├── Distribucion-Normal-Salarios-FPRO/
+│   ├── Valor-Esperado-Distribucion-Discreta-FPRO/
 │   └── Algebra-Lineal-FPRO/
 ├── Parciales/
-│   ├── Parcial-Clasificacion-de-Credito-FPRO/
-│   └── Parcial-Distribucion-Binomial-FPRO/
+│   ├── Clasificacion-de-Credito-FPRO/
+│   └── Distribucion-Binomial-Control-de-Calidad-FPRO/
 ├── Recursos/
 │   ├── Simulacion-y-Probabilidad-Condicional-FPRO/
 │   └── Distribuciones-Normal-y-Discreta-FPRO/

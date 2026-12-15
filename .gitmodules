@@ -6,25 +6,25 @@
 	path = Proyectos/Distribuciones-Rademacher-y-Erlang-FPRO
 	url = https://github.com/JuanGuayazanC/Distribuciones-Rademacher-y-Erlang-FPRO.git
 	branch = main
-[submodule "Talleres/Taller-Probabilidad-Condicional-en-R-FPRO"]
-	path = Talleres/Taller-Probabilidad-Condicional-en-R-FPRO
-	url = https://github.com/JuanGuayazanC/Taller-Probabilidad-Condicional-en-R-FPRO.git
+[submodule "Talleres/Probabilidad-Condicional-FPRO"]
+	path = Talleres/Probabilidad-Condicional-FPRO
+	url = https://github.com/JuanGuayazanC/Probabilidad-Condicional-FPRO.git
 	branch = main
-[submodule "Talleres/Taller-Distribucion-Normal-Salarios-FPRO"]
-	path = Talleres/Taller-Distribucion-Normal-Salarios-FPRO
-	url = https://github.com/JuanGuayazanC/Taller-Distribucion-Normal-Salarios-FPRO.git
+[submodule "Talleres/Distribucion-Normal-Salarios-FPRO"]
+	path = Talleres/Distribucion-Normal-Salarios-FPRO
+	url = https://github.com/JuanGuayazanC/Distribucion-Normal-Salarios-FPRO.git
 	branch = main
-[submodule "Talleres/Taller-Distribucion-Discreta-Valor-Esperado-FPRO"]
-	path = Talleres/Taller-Distribucion-Discreta-Valor-Esperado-FPRO
-	url = https://github.com/JuanGuayazanC/Taller-Distribucion-Discreta-Valor-Esperado-FPRO.git
+[submodule "Talleres/Valor-Esperado-Distribucion-Discreta-FPRO"]
+	path = Talleres/Valor-Esperado-Distribucion-Discreta-FPRO
+	url = https://github.com/JuanGuayazanC/Valor-Esperado-Distribucion-Discreta-FPRO.git
 	branch = main
-[submodule "Parciales/Parcial-Clasificacion-de-Credito-FPRO"]
-	path = Parciales/Parcial-Clasificacion-de-Credito-FPRO
-	url = https://github.com/JuanGuayazanC/Parcial-Clasificacion-de-Credito-FPRO.git
+[submodule "Parciales/Clasificacion-de-Credito-FPRO"]
+	path = Parciales/Clasificacion-de-Credito-FPRO
+	url = https://github.com/JuanGuayazanC/Clasificacion-de-Credito-FPRO.git
 	branch = main
-[submodule "Parciales/Parcial-Distribucion-Binomial-FPRO"]
-	path = Parciales/Parcial-Distribucion-Binomial-FPRO
-	url = https://github.com/JuanGuayazanC/Parcial-Distribucion-Binomial-FPRO.git
+[submodule "Parciales/Distribucion-Binomial-Control-de-Calidad-FPRO"]
+	path = Parciales/Distribucion-Binomial-Control-de-Calidad-FPRO
+	url = https://github.com/JuanGuayazanC/Distribucion-Binomial-Control-de-Calidad-FPRO.git
 	branch = main
 [submodule "Recursos/Simulacion-y-Probabilidad-Condicional-FPRO"]
 	path = Recursos/Simulacion-y-Probabilidad-Condicional-FPRO
