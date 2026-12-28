@@ -7,6 +7,12 @@ Agrupa los talleres, parciales, recursos y el proyecto del curso.
 [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
 Escuela Colombiana de Ingeniería Julio Garavito
 
+## Información académica
+
+**Unidad académica:** Coordinación de Ingeniería Estadística (IEST)  
+**Programa:** Ingeniería Estadística  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
