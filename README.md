@@ -59,13 +59,11 @@ El curso aborda los siguientes temas.
 ## Herramientas
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" alt="Logo de Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="60" alt="Logo de R" title="R" />
 </p>
 
 - **R:** talleres, parciales y simulaciones de probabilidad.
 - **R Markdown:** informes reproducibles renderizados en HTML.
-- **Git:** gestión de los repositorios y submódulos.
 
 ## Cómo usar este repositorio
 
